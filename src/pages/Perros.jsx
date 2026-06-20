@@ -1,7 +1,12 @@
 function Perros() {
     return (
         <>
-        <h1>Perros</h1>
+        <section className="page">
+            <h1>🐶 Nuestros Perros</h1>
+            <section className="pets-grids">
+        
+            </section>
+        </section>
         </>
     );
 }
