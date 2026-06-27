@@ -9,6 +9,7 @@ function Navbar(){
                 <NavLink to="/" className="nav-link">Inicio</NavLink>
                 <NavLink to="/perros" className="nav-link">Perros</NavLink>
                 <NavLink to="/gatos" className="nav-link">Gatos</NavLink>
+                <NavLink to="/favoritos" className="nav-link">Favoritos</NavLink>
             </section>
         </nav>
     );
